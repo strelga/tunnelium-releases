@@ -1,6 +1,6 @@
 # Tunnelium для macOS
 
-[**Скачать последнюю версию для Mac**](https://github.com/strelga/tunnelium-releases/releases/latest/download/Tunnelium-macOS-universal.zip) · [Все версии и контрольные суммы](https://github.com/strelga/tunnelium-releases/releases)
+[**Последняя версия для Mac**](https://github.com/strelga/tunnelium-releases/releases/latest) · [Все версии и контрольные суммы](https://github.com/strelga/tunnelium-releases/releases)
 
 Для macOS 15 и новее. Один ZIP подходит для Apple Silicon и Intel.
 
@@ -8,16 +8,16 @@
 
 ## Установка
 
-1. Скачайте `Tunnelium-macOS-universal.zip` по ссылке выше. На странице релиза выбирайте этот файл. Архивы GitHub с пометкой **Source code** содержат только материалы этой страницы.
+1. Откройте последний релиз по ссылке выше и скачайте ZIP из его описания. Имя файла содержит номер версии, например `Tunnelium-2.5.2-macOS-universal.zip`. Архивы GitHub с пометкой **Source code** содержат только материалы этой страницы.
 2. Распакуйте ZIP и перенесите `Tunnelium.app` в папку `~/Applications`. Создайте её, если потребуется.
 3. Откройте приложение, выберите полученный JSON и нажмите на щит с буквой **t** в строке меню. Подробная инструкция есть в `READ-ME.txt` внутри архива.
 
 У приложения локальная подпись без нотариального заверения Apple. Если macOS показывает предупреждение, проверьте источник загрузки и сверьте SHA-256 с указанной в релизе. [Справка Apple](https://support.apple.com/ru-ru/102445).
 
-Команда для проверки файла в стандартной папке загрузок
+Команда покажет SHA-256 каждой версии Tunnelium в папке загрузок. Сравните строку нужной версии с суммой в её релизе.
 
 ```sh
-shasum -a 256 ~/Downloads/Tunnelium-macOS-universal.zip
+shasum -a 256 ~/Downloads/Tunnelium-*-macOS-universal.zip
 ```
 
 ## Выбор режима
